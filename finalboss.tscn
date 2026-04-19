@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://u1bonvyv21vd"]
+
+[ext_resource type="Texture2D" uid="uid://bx7g1r8ht1yeo" path="res://Sprites and music/2v_98j.png" id="1_tpsqw"]
+[ext_resource type="Script" uid="uid://bdwvqbj3vsq51" path="res://playagain.gd" id="2_5v2fh"]
+
+[node name="Control" type="Control" unique_id=1648351741]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=183892410]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1, 0.98627925)
+
+[node name="Sprite2D" type="Sprite2D" parent="PanelContainer" unique_id=1173197316]
+position = Vector2(578.6558, 328)
+scale = Vector2(3.3236644, 1.8317068)
+texture = ExtResource("1_tpsqw")
+
+[node name="Button" type="Button" parent="." unique_id=923256606]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 147.0
+offset_right = 125.00001
+offset_bottom = 201.0
+scale = Vector2(10.880001, 6.0399995)
+text = "you escaped
+"
+script = ExtResource("2_5v2fh")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
